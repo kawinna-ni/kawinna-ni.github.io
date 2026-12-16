@@ -8,7 +8,7 @@ date: 2025-01-01
 
  <br/> <img src='/images/flattube.png'>
 
-- **K. Nipatphonsakun**, I. Hayashi, and T. Watanabe, “A Garment-Integrated Shape-Changing Actuator for Facilitating Dressing,” _Scientific Reports_, Feb. 2026, Accepted. [DOI](https://doi.org/10.21203/rs.3.rs-8868195/v1).
+- **K. Nipatphonsakun**, I. Hayashi, and T. Watanabe, “A Garment-Integrated Shape-Changing Actuator for Facilitating Dressing,” _Scientific Reports_, vol. 16, no. 35357, 2026. [DOI](https://doi.org/10.1038/s41598-026-60789-z).
 
 - Y. Inaba, **K. Nipatphonsakun**, K. Kakegawa, T. Matsuda, S. Shimoda, and T. Watanabe, “Flat-Tube Bending and Compression Actuator for Light-Touch Sit-to-Stand Assistance,” _2026 IEEE 9th International Conference on Soft Robotics (RoboSoft)_, Kanazawa, Japan, 2026, pp. 899-906, [DOI](https://doi.org/10.1109/RoboSoft67810.2026.11522839).
 
